@@ -17,7 +17,28 @@ TBD
 title: Tech Tree
 ---
 flowchart TD
-    RecipeGridLamp[RecipeGridLamp]
-    Lamp[Lamp]
+    RecipeGridLightBulb[
+        RecipeGridLamp
+        <hr>Ingriedients:
+        - Clear Quartz
+        - Sand
+        <hr>Recipe: 
+        <img src="https://wiki.vintagestory.at/images/thumb/4/44/Crafting_GUI.png/174px-Crafting_GUI.png"/>
+    ]
+
+    MetalPlate[Metal Plate]
+    LightBulb[Light Bulb]
+
+    RecipeGridLamp[
+        RecipeGridLamp
+        <hr>Ingriedients:
+        - Metal Plate
+        - Light Bulb
+        <hr>Recipe: 
+        <img src="https://wiki.vintagestory.at/images/thumb/4/44/Crafting_GUI.png/174px-Crafting_GUI.png"/>
+    ]
+    RecipeGridLightBulb --> LightBulb
+    MetalPlate --> RecipeGridLamp
+    LightBulb --> RecipeGridLamp
     RecipeGridLamp --> Lamp
 ```
