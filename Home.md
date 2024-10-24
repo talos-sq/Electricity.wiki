@@ -13,6 +13,10 @@ TBD
 
 # Tech Tree
 
+
+
+
+```mermaid
 ---
 title: Animal example
 ---
@@ -39,3 +43,4 @@ classDiagram
         +bool is_wild
         +run()
     }
+```
